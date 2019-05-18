@@ -1,0 +1,1 @@
+Redux middleware allows us to modify actions beofre they get to their final desitnation.
