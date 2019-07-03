@@ -1,1 +1,3 @@
-express has sooo many documents like super a lot and mongo data seems more straight forward then I was initially expecting.  In all seriousness though this is a placeholder
+This reading was about Express routers.  express router is a package that can be downloaded with npm.  What it does is allow you to store routes in separate files and import them like a module.  This can be useful because it helps with DRY code.  It also makes your code more readable and less wall of text-ish.  You can also use these routers to set middleware to specific groups of routes but not on other routes by including middleware on every route run fronm a specific router.
+
+The second reading is about mongoose schema middleware which allows you to trigger a function everytime that an event is triggered on a model.   
